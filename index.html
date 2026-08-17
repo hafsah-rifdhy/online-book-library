@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Book Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">📚 BookNest</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#books">Books</a>
+            <a href="#library">My Library</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Your Next Favorite Book</h1>
+            <p>Browse, search and save your favorite books in one place.</p>
+            <a href="#books" class="hero-btn">Explore Books</a>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section class="books-section" id="books">
+
+        <h2>Our Book Collection</h2>
+        <p class="section-text">Find a book that matches your interests.</p>
+
+        <!-- Search and Filter -->
+        <div class="controls">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="🔍 Search by title or author..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Fiction">Fiction</option>
+                <option value="Fantasy">Fantasy</option>
+                <option value="Mystery">Mystery</option>
+                <option value="Romance">Romance</option>
+                <option value="Self Help">Self Help</option>
+            </select>
+        </div>
+
+        <!-- Books -->
+        <div class="book-container" id="bookContainer">
+
+            <div class="book-card" data-title="The Silent Patient" data-author="Alex Michaelides" data-category="Mystery">
+                <div class="book-cover cover1">📖</div>
+                <div class="book-info">
+                    <span class="category">Mystery</span>
+                    <h3>The Silent Patient</h3>
+                    <p>Alex Michaelides</p>
+                    <button onclick="addToLibrary('The Silent Patient')">
+                        + My Library
+                    </button>
+                </div>
+            </div>
+
+            <div class="book-card" data-title="Harry Potter" data-author="J.K. Rowling" data-category="Fantasy">
+                <div class="book-cover cover2">🪄</div>
+                <div class="book-info">
+                    <span class="category">Fantasy</span>
+                    <h3>Harry Potter</h3>
+                    <p>J.K. Rowling</p>
+                    <button onclick="addToLibrary('Harry Potter')">
+                        + My Library
+                    </button>
+                </div>
+            </div>
+
+            <div class="book-card" data-title="Pride and Prejudice" data-author="Jane Austen" data-category="Romance">
+                <div class="book-cover cover3">💕</div>
+                <div class="book-info">
+                    <span class="category">Romance</span>
+                    <h3>Pride and Prejudice</h3>
+                    <p>Jane Austen</p>
+                    <button onclick="addToLibrary('Pride and Prejudice')">
+                        + My Library
+                    </button>
+                </div>
+            </div>
+
+            <div class="book-card" data-title="Atomic Habits" data-author="James Clear" data-category="Self Help">
+                <div class="book-cover cover4">✨</div>
+                <div class="book-info">
+                    <span class="category">Self Help</span>
+                    <h3>Atomic Habits</h3>
+                    <p>James Clear</p>
+                    <button onclick="addToLibrary('Atomic Habits')">
+                        + My Library
+                    </button>
+                </div>
+            </div>
+
+            <div class="book-card" data-title="The Alchemist" data-author="Paulo Coelho" data-category="Fiction">
+                <div class="book-cover cover5">🌙</div>
+                <div class="book-info">
+                    <span class="category">Fiction</span>
+                    <h3>The Alchemist</h3>
+                    <p>Paulo Coelho</p>
+                    <button onclick="addToLibrary('The Alchemist')">
+                        + My Library
+                    </button>
+                </div>
+            </div>
+
+            <div class="book-card" data-title="The Hobbit" data-author="J.R.R. Tolkien" data-category="Fantasy">
+                <div class="book-cover cover6">🐉</div>
+                <div class="book-info">
+                    <span class="category">Fantasy</span>
+                    <h3>The Hobbit</h3>
+                    <p>J.R.R. Tolkien</p>
+                    <button onclick="addToLibrary('The Hobbit')">
+                        + My Library
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noBooks" class="no-books">No books found.</p>
+
+    </section>
+
+    <!-- My Library -->
+    <section class="library-section" id="library">
+
+        <h2>My Library ❤️</h2>
+        <p class="section-text">Your saved books will appear here.</p>
+
+        <div id="libraryList" class="library-list">
+            <p class="empty-message">You haven't added any books yet.</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 BookNest | Online Book Library</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
